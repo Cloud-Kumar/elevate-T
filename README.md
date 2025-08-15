@@ -1,4 +1,4 @@
-# Broadened Chatbot
+# Chatbot
 
 This is a simple, yet interactive command-line chatbot written in Python. It's designed to be more engaging than a basic response bot, with features like memory, calculations, and recommendations, all running within a terminal window.
 
@@ -72,4 +72,5 @@ Chatbot: I remember you told me that 'my favorite color is blue'.
 Alex: calculate 100 / 4
 Chatbot: The result is 25.0.
 Alex: bye
+
 Chatbot: Goodbye, Alex! It was nice chatting.
